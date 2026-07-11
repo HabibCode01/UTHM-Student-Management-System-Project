@@ -56,7 +56,7 @@ Security is implemented throughout the architecture using secure session control
 
 | Admin Dashboard | Student Portal | Course Registration | Campus Life |
 | :---: | :---: | :---: | :---: |
-| <img src="assets/admin.jpeg" width="200"/> | <img src="assets/student.jpeg" width="200"/> | <img src="assets/courses.jpeg" width="200"/> | <img src="assets/campus.jpeg" width="200"/> |
+| <img src="assets/admin.png" width="200"/> | <img src="assets/student.png" width="200"/> | <img src="assets/courses.png" width="200"/> | <img src="assets/campus.png" width="200"/> |
 
 ---
 
